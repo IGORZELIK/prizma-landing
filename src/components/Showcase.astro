@@ -29,8 +29,8 @@ const cases = [
   },
   {
     id: 'pfanne',
-    tab: L('Produktion', 'Manufacturing', 'Производство'),
-    name: L('Hersteller', 'Manufacturer', 'Производитель'),
+    tab: L('Manufaktur', 'Craft', 'Мануфактура'),
+    name: L('Manufaktur', 'Craft maker', 'Мануфактура'),
     place: L('Gusseisenpfannen', 'Cast iron pans', 'Чугунные сковороды'),
     items: [
       { type: 'reel', video: '/cases/pfanne/reel.mp4', poster: '/cases/pfanne/reel-poster.webp', sound: true,
@@ -45,14 +45,14 @@ const cases = [
     id: 'reise',
     tab: L('Reisebüro', 'Travel agency', 'Турагентство'),
     name: L('Reisebüro', 'Travel agency', 'Турагентство'),
-    place: L('Inhalte auf Ukrainisch', 'Content in Ukrainian', 'Контент на украинском'),
+    place: L('Beispiel auf Deutsch', 'Example in German', 'Пример на немецком'),
     items: [
-      { type: 'reel', video: '/cases/reise/avatar.mp4', poster: '/cases/reise/avatar-poster.webp',
-        caption: L('Der Avatar der Managerin ist mit KI erzeugt, die Aufnahmen des Hotels sind echt.', 'The manager’s avatar is AI-generated, the hotel footage is real.', 'Аватар менеджера создан ИИ, кадры отеля настоящие.') },
-      { type: 'carousel', carousel: slides('reise', 5),
-        caption: L('Aus einem Angebot des Veranstalters wird ein Album: Preis, Termine, Kontakt der Managerin, je Slide ein Vorteil.', 'A tour operator offer becomes an album: price, dates, the manager’s contact, one highlight per slide.', 'Предложение туроператора превращается в альбом: цена, даты, контакт менеджера, по преимуществу на слайд.') },
-      { type: 'reel', video: '/cases/reise/paper.mp4', poster: '/cases/reise/paper-poster.webp',
-        caption: L('Hook in den ersten Sekunden, dann Hotels, Preis und Kontakt der Managerin.', 'A hook in the first seconds, then hotels, price and the manager’s contact.', 'Хук в первые секунды, потом отели, цена и контакт менеджера.') },
+      { type: 'reel', video: '/cases/reise/de/avatar.mp4', poster: '/cases/reise/de/avatar-poster.webp',
+        caption: L('Rotes Meer in zwölf Sekunden, Untertitel statt Ton. Der Avatar ist mit KI erzeugt, die Aufnahmen sind echt.', 'The Red Sea in twelve seconds, subtitles instead of sound. The avatar is AI-generated, the footage is real.', 'Красное море за двенадцать секунд, субтитры вместо звука. Аватар создан ИИ, кадры настоящие.') },
+      { type: 'carousel', carousel: slides('reise/de', 5),
+        caption: L('Aus einem Angebot des Veranstalters wird ein Album: Preis, Termine und Anfrage auf dem Titel, je Slide ein Vorteil des Hotels.', 'A tour operator offer becomes an album: price, dates and a call to enquire on the cover, one hotel highlight per slide.', 'Предложение туроператора превращается в альбом: цена, даты и призыв написать на обложке, по преимуществу отеля на слайд.') },
+      { type: 'reel', video: '/cases/reise/de/paper.mp4', poster: '/cases/reise/de/paper-poster.webp',
+        caption: L('Hook in den ersten Sekunden, dann Hotel, Preis und Termin, zum Schluss der Aufruf zur Anfrage.', 'A hook in the first seconds, then hotel, price and dates, ending with a call to enquire.', 'Хук в первые секунды, потом отель, цена и даты, в конце призыв оставить заявку.') },
     ],
   },
 ];
