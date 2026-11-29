@@ -77,7 +77,7 @@ Approval fully automatic, partial or per post, following your rules. Then the po
 
 ## Content for your industry.
 
-E-commerce, craft makers, travel. This is the content PRIZMA produces. Most of it is built on our clients' real photos and videos. Whether and where AI is added is the client's call. In the examples, the caption says so.
+E-commerce, manufacturers, travel. This is the content PRIZMA produces. Most of it is built on our clients' real photos and videos. Whether and where AI is added is the client's call. In the examples, the caption says so.
 
 ### E-commerce — Online shop (Food & household)
 
@@ -91,7 +91,7 @@ Around 19,000 items from over 70 sellers. PRIZMA picks topics straight from the 
 
 - Recipe pin: leads to the recipe page and on to matching products.
 
-### Craft — Craft maker (Cast iron pans)
+### Manufacturers — Manufacturer (Cast iron pans)
 
 - Fully AI-generated: steak onto the hot pan, grill marks, closing shot with claim. Sound on: bottom right.
 

@@ -79,7 +79,7 @@ Freigabe vollautomatisch, teilweise oder je Beitrag, ganz nach Ihren Regeln. Dan
 
 ## Content für Ihre Branche.
 
-Online-Handel, Manufaktur, Reisebüro. So sieht der Content aus, den PRIZMA erstellt. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde. In den Beispielen steht es in der Beschreibung.
+Online-Handel, Hersteller, Reisebüro. So sieht der Content aus, den PRIZMA erstellt. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde. In den Beispielen steht es in der Beschreibung.
 
 ### Online-Handel — Online-Shop (Lebensmittel & Haushalt)
 
@@ -93,7 +93,7 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Rezept-Pin: führt auf die Rezeptseite, dort zu den passenden Produkten.
 
-### Manufaktur — Manufaktur (Gusseisenpfannen)
+### Hersteller — Hersteller (Gusseisenpfannen)
 
 - Komplett mit KI erzeugt: Steak auf die heiße Pfanne, Grillstreifen, Schlussbild mit Claim. Ton an: unten rechts.
 
