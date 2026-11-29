@@ -79,7 +79,7 @@ Freigabe vollautomatisch, teilweise oder je Beitrag, ganz nach Ihren Regeln. Dan
 
 ## Content für Ihre Branche.
 
-Online-Handel, Produktion, Reisebüro. So sieht der Content aus, den PRIZMA erstellt. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde. In den Beispielen steht es in der Beschreibung.
+Online-Handel, Manufaktur, Reisebüro. So sieht der Content aus, den PRIZMA erstellt. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde. In den Beispielen steht es in der Beschreibung.
 
 ### Online-Handel — Online-Shop (Lebensmittel & Haushalt)
 
@@ -93,7 +93,7 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Rezept-Pin: führt auf die Rezeptseite, dort zu den passenden Produkten.
 
-### Produktion — Hersteller (Gusseisenpfannen)
+### Manufaktur — Manufaktur (Gusseisenpfannen)
 
 - Komplett mit KI erzeugt: Steak auf die heiße Pfanne, Grillstreifen, Schlussbild mit Claim. Ton an: unten rechts.
 
@@ -101,13 +101,13 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Komplett mit KI erzeugt: Saisonpost für Herbst, Grillabend in der Küche statt draußen.
 
-### Reisebüro — Reisebüro (Inhalte auf Ukrainisch)
+### Reisebüro — Reisebüro (Beispiel auf Deutsch)
 
-- Der Avatar der Managerin ist mit KI erzeugt, die Aufnahmen des Hotels sind echt.
+- Der Avatar der Managerin ist mit KI erzeugt, die Aufnahmen sind echt. Untertitel auf Deutsch.
 
-- Aus einem Angebot des Veranstalters wird ein Album: Preis, Termine, Kontakt der Managerin, je Slide ein Vorteil.
+- Aus einem Angebot des Veranstalters wird ein Album: Preis, Termine und Anfrage auf dem Titel, je Slide ein Vorteil des Hotels.
 
-- Hook in den ersten Sekunden, dann Hotels, Preis und Kontakt der Managerin.
+- Hook in den ersten Sekunden, dann Hotel, Preis und Termin, zum Schluss der Aufruf zur Anfrage.
 
 ## Für wen PRIZMA arbeitet
 
