@@ -23,17 +23,18 @@ H_SMALL, X_SMALL = 720, 24
 
 # фраза, начало, конец: по украинским фразам v4 («Це варто побачити!», «Дивіться,», «яка краса!» ...)
 PHRASES = [
-    ("Das muss man sehen!", 0.45, 2.5),
-    ("Schaut mal,", 2.5, 3.0),
-    ("wie schön!", 3.0, 4.5),
-    ("Und das sind nicht", 4.5, 5.25),
-    ("die Malediven.", 5.25, 6.0),
-    ("Gigantische", 6.0, 7.0),
-    ("Seekühe!", 7.0, 8.0),
-    ("Das wollt ihr bestimmt", 8.0, 9.0),
+    ("Das musst du", 0.45, 1.4),
+    ("mit eigenen Augen sehen!", 1.4, 2.5),
+    ("Schau mal,", 2.5, 3.0),
+    ("wie traumhaft!", 3.0, 4.5),
+    ("Nein, das sind", 4.5, 5.25),
+    ("nicht die Malediven.", 5.25, 6.0),
+    ("Hier leben", 6.0, 7.0),
+    ("riesige Seekühe!", 7.0, 8.0),
+    ("Das willst du sofort", 8.0, 9.0),
     ("mit Freunden teilen.", 9.0, 10.5),
-    ("Und die Mädels machen", 10.5, 11.4),
-    ("einmalige Fotoshootings.", 11.4, 12.0),
+    ("Und hier entstehen", 10.5, 11.4),
+    ("einmalige Unterwasserfotos.", 11.4, 12.0),
 ]
 YELLOW = (232, 204, 10)
 SUB_BOTTOM = 910  # нижний край строки субтитров, как MarginV 1010 в клиентском .ass

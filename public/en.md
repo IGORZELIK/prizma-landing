@@ -103,7 +103,7 @@ Around 19,000 items from over 70 sellers. PRIZMA picks topics straight from the 
 
 - The manager’s avatar is AI-generated, the footage is real. Subtitles in German.
 
-- A tour operator offer becomes an album: price, dates and a call to enquire on the cover, one hotel highlight per slide.
+- A tour operator offer becomes an album: price and dates on the cover, one hotel highlight per slide.
 
 - A hook in the first seconds, then hotel, price and dates, ending with a call to enquire.
 

@@ -105,7 +105,7 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Der Avatar der Managerin ist mit KI erzeugt, die Aufnahmen sind echt. Untertitel auf Deutsch.
 
-- Aus einem Angebot des Veranstalters wird ein Album: Preis, Termine und Anfrage auf dem Titel, je Slide ein Vorteil des Hotels.
+- Aus einem Angebot des Veranstalters wird ein Album: Preis und Termine auf dem Titel, je Slide ein Vorteil des Hotels.
 
 - Hook in den ersten Sekunden, dann Hotel, Preis und Termin, zum Schluss der Aufruf zur Anfrage.
 
