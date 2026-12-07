@@ -40,11 +40,11 @@
     ]
   },
   "for_whom": {
-    "heading": "Für Onlineshops, Hersteller und Partner",
+    "heading": "Für Onlineshops, Hersteller und Reiseveranstalter",
     "items": [
       { "title": "Onlineshops", "desc": "Ihr Sortiment ist laufend auf Ihren Kanälen zu sehen: Produkte, Preise und Aktionen, die auch in der Suche gefunden werden." },
       { "title": "Hersteller und Marken", "desc": "Aus Produktdaten und Fachwissen entstehen Inhalte, die Kunden finden und verstehen." },
-      { "title": "Reisebüros", "desc": "Angebote bleiben durchgehend sichtbar, ohne dass jemand sie einzeln aufbereitet." },
+      { "title": "Reiseveranstalter", "desc": "Angebote bleiben durchgehend sichtbar, ohne dass jemand sie einzeln aufbereitet." },
       { "title": "Agenturen und Reseller", "desc": "Wir produzieren für Ihre Kundenmarken, jede mit eigener Tonalität. Ansprechpartner Ihrer Kunden bleiben Sie." }
     ]
   },
@@ -225,8 +225,8 @@
     ]
   },
   "seo_home": {
-    "title": "Automatisierter Social-Media-Content für Onlineshops und Hersteller | PRIZMA",
-    "description": "Beiträge, Reels, Karussells und Stories aus Ihren Produktdaten, automatisiert produziert und nach Plan veröffentlicht. Festes Monatspaket ab 490 € zzgl. USt. PRIZMA aus Bielefeld."
+    "title": "Automatisierter Social-Media-Content aus Produktdaten | PRIZMA",
+    "description": "Beiträge, Reels, Karussells und Stories aus Produktdaten für Onlineshops, Hersteller und Reiseveranstalter, automatisiert produziert. Ab 490 €/Monat zzgl. USt."
   },
   "seo_legal": {
     "impressum": {
@@ -247,7 +247,7 @@
     }
   },
   "seo": {
-    "title": "Automatisierter Social-Media-Content für Onlineshops und Hersteller | PRIZMA",
-    "description": "Beiträge, Reels, Karussells und Stories aus Ihren Produktdaten, automatisiert produziert und nach Plan veröffentlicht. Festes Monatspaket ab 490 € zzgl. USt. PRIZMA aus Bielefeld."
+    "title": "Automatisierter Social-Media-Content aus Produktdaten | PRIZMA",
+    "description": "Beiträge, Reels, Karussells und Stories aus Produktdaten für Onlineshops, Hersteller und Reiseveranstalter, automatisiert produziert. Ab 490 €/Monat zzgl. USt."
   }
 }

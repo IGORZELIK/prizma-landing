@@ -1,6 +1,6 @@
 ---
-title: "Automatisierter Social-Media-Content für Onlineshops und Hersteller | PRIZMA"
-description: "Beiträge, Reels, Karussells und Stories aus Ihren Produktdaten, automatisiert produziert und nach Plan veröffentlicht. Festes Monatspaket ab 490 € zzgl. USt. PRIZMA aus Bielefeld."
+title: "Automatisierter Social-Media-Content aus Produktdaten | PRIZMA"
+description: "Beiträge, Reels, Karussells und Stories aus Produktdaten für Onlineshops, Hersteller und Reiseveranstalter, automatisiert produziert. Ab 490 €/Monat zzgl. USt."
 image: "https://prizma.to/og-image.png"
 ---
 
@@ -109,7 +109,7 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Hook in den ersten Sekunden, dann Hotels, Preis und Kontakt der Managerin.
 
-## Für Onlineshops, Hersteller und Partner
+## Für Onlineshops, Hersteller und Reiseveranstalter
 
 ### Onlineshops
 
@@ -119,7 +119,7 @@ Ihr Sortiment ist laufend auf Ihren Kanälen zu sehen: Produkte, Preise und Akti
 
 Aus Produktdaten und Fachwissen entstehen Inhalte, die Kunden finden und verstehen.
 
-### Reisebüros
+### Reiseveranstalter
 
 Angebote bleiben durchgehend sichtbar, ohne dass jemand sie einzeln aufbereitet.
 
