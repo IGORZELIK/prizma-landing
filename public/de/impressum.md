@@ -18,7 +18,7 @@ Deutschland
 
 ## Kontakt
 
-Telefon: [+49 521 96377655](tel:+4952196377655) (KI-Assistentin)
+Telefon: [+49 521 98995858](tel:+4952198995858) (KI-Assistentin)
 E-Mail: [contact@digitalkin.co](mailto:contact@digitalkin.co)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV

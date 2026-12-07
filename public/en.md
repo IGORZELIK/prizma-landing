@@ -8,11 +8,11 @@ image: "https://prizma.to/og-image.png"
 
 PRIZMA is a system that turns your product data into posts, reels, carousels and articles and publishes them on your channels on schedule. We set it up and run it for you. The monthly volume is agreed up front.
 
-[Call Sofie](tel:+4952196377655)
+[Call Sofie](tel:+4952198995858)
 
 [Write to us](https://prizma.to/en#contact)
 
-AI assistant, around the clock: +49 521 96377655
+AI assistant, around the clock: +49 521 98995858
 
 ## One topic. Six formats. Every channel.
 
@@ -213,7 +213,7 @@ Tell us about your products and channels. We'll suggest a monthly scope and show
 
 ### Direct contact
 
-- Phone: [+49 521 96377655](tel:+4952196377655)
+- Phone: [+49 521 98995858](tel:+4952198995858)
 - Email: [contact@digitalkin.co](mailto:contact@digitalkin.co)
 - Location: Bielefeld, Germany
 - Languages: German · English · Russian

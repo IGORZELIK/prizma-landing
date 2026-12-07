@@ -197,7 +197,7 @@ function renderHome(t, lang, { title, description, canonical, showcase, roadmapS
     '',
     t.hero.subtitle,
     '',
-    `[${t.hero.cta_primary}](tel:+4952196377655)`,
+    `[${t.hero.cta_primary}](tel:+4952198995858)`,
     '',
     `[${t.hero.cta_secondary}](${canonical}#contact)`,
     '',
@@ -256,7 +256,7 @@ function renderHome(t, lang, { title, description, canonical, showcase, roadmapS
   lines.push(`## ${t.sofie.name} (${t.sofie.role})`, '', t.sofie.text, '');
   lines.push(`## ${t.cta.heading}`, '', t.cta.subtitle, '');
   lines.push(`### ${t.cta.contacts.heading}`, '');
-  lines.push(`- ${t.cta.contacts.phone}: [+49 521 96377655](tel:+4952196377655)`);
+  lines.push(`- ${t.cta.contacts.phone}: [+49 521 98995858](tel:+4952198995858)`);
   lines.push(`- ${t.cta.contacts.email}: [contact@digitalkin.co](mailto:contact@digitalkin.co)`);
   lines.push(`- ${t.cta.contacts.location}: ${t.cta.contacts.location_value}`);
   lines.push(`- ${t.cta.contacts.languages}: ${t.cta.contacts.languages_value}`);
@@ -301,7 +301,7 @@ function jsonLdBlock(t) {
         url: 'https://prizma.to',
         logo: 'https://prizma.to/favicon.png',
         email: 'contact@digitalkin.co',
-        telephone: '+49-521-96377655',
+        telephone: '+49-521-98995858',
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Bielefeld',
@@ -310,7 +310,7 @@ function jsonLdBlock(t) {
         areaServed: countries,
         contactPoint: {
           '@type': 'ContactPoint',
-          telephone: '+49-521-96377655',
+          telephone: '+49-521-98995858',
           email: 'contact@digitalkin.co',
           contactType: 'customer service',
           areaServed: countries,
@@ -444,7 +444,7 @@ function assertMarkdown(pages) {
     '274 veröffentlichte Inhalte',
     'contact@digitalkin.co',
     'Bielefeld, Deutschland',
-    '+49 521 96377655',
+    '+49 521 98995858',
     'Content-Produktion als Service',
   ]) {
     if (!de.includes(phrase)) throw new Error(`German markdown is missing a page fact: ${phrase}`);

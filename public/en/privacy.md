@@ -34,7 +34,7 @@ We use Vercel Analytics for anonymous, aggregated analysis of site usage. No coo
 
 If you complete the contact form, we process the data you provide (name, email address, and optionally company and message) in order to handle your enquiry. For immediate notification, these details are forwarded to us via the messaging service Telegram (Telegram FZ-LLC, Dubai, United Arab Emirates). There is no EU Commission adequacy decision for the UAE; the transfer therefore takes place on the basis of your enquiry and for the performance of pre-contractual measures. The legal basis is Art. 6 para. 1 lit. b and lit. f GDPR. If you wish to avoid this transfer, please contact us directly by email.
 
-**Phone:** Calls to +49 521 96377655 are answered by the AI assistant of Digitalkin AI, which says so at the start of the call. The data processed is described in the [privacy policy of digitalkin.co](https://www.digitalkin.co/datenschutz.html), section 6.
+**Phone:** Calls to +49 521 98995858 are answered by the AI assistant of Digitalkin AI, which says so at the start of the call. The data processed is described in the [privacy policy of digitalkin.co](https://www.digitalkin.co/datenschutz.html), section 6.
 
 ## 6. Data Retention
 

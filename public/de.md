@@ -10,11 +10,11 @@ Eine Idee. Alle Formen.
 
 PRIZMA ist ein System, das aus Ihren Produktdaten Beiträge, Reels, Karussells und Artikel erstellt und nach Plan auf Ihren Kanälen veröffentlicht. Wir richten es für Sie ein und betreiben es. Der Umfang pro Monat ist fest vereinbart.
 
-[Sofie anrufen](tel:+4952196377655)
+[Sofie anrufen](tel:+4952198995858)
 
 [Anfrage schreiben](https://prizma.to/de#contact)
 
-KI-Assistentin, rund um die Uhr: +49 521 96377655
+KI-Assistentin, rund um die Uhr: +49 521 98995858
 
 ## Ein Thema. Sechs Formate. Alle Kanäle.
 
@@ -237,7 +237,7 @@ PRIZMA verarbeitet Inhalte Ihres Unternehmens: Produkte, Angebote, Termine und A
 
 ### Wo sitzt PRIZMA und für welche Region werden die Texte ausgerichtet?
 
-Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 96377655, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar.
+Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar.
 
 ## Sofie (KI-Assistentin)
 
@@ -249,7 +249,7 @@ Nennen Sie uns Ihre Produkte und Kanäle. Wir schlagen einen Monatsumfang vor un
 
 ### Direkter Kontakt
 
-- Telefon: [+49 521 96377655](tel:+4952196377655)
+- Telefon: [+49 521 98995858](tel:+4952198995858)
 - E-Mail: [contact@digitalkin.co](mailto:contact@digitalkin.co)
 - Standort: Bielefeld, Deutschland
 - Sprachen: Deutsch · Englisch · Russisch
@@ -276,7 +276,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
       "url": "https://prizma.to",
       "logo": "https://prizma.to/favicon.png",
       "email": "contact@digitalkin.co",
-      "telephone": "+49-521-96377655",
+      "telephone": "+49-521-98995858",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bielefeld",
@@ -298,7 +298,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
       ],
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+49-521-96377655",
+        "telephone": "+49-521-98995858",
         "email": "contact@digitalkin.co",
         "contactType": "customer service",
         "areaServed": [
@@ -446,7 +446,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Wo sitzt PRIZMA und für welche Region werden die Texte ausgerichtet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 96377655, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar."
+            "text": "Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar."
           }
         }
       ]
