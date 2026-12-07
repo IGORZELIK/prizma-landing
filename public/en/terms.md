@@ -1,5 +1,5 @@
 ---
-title: "Terms for using the PRIZMA system"
+title: "Terms of Use | PRIZMA"
 description: "Rules for companies that use PRIZMA to produce and publish content. English summary; the German terms control if the texts differ."
 image: "https://prizma.to/og-image.png"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Nutzungsbedingungen | PRIZMA"
+title: "AGB | PRIZMA"
 description: "Regeln für die Nutzung von PRIZMA, der Content-Plattform für Unternehmen. Vertragspartner ist Digitalkin AI in Bielefeld."
 image: "https://prizma.to/og-image.png"
 ---

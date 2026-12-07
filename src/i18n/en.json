@@ -180,19 +180,19 @@
   },
   "seo_legal": {
     "impressum": {
-      "title": "Company details | PRIZMA",
+      "title": "Imprint | PRIZMA",
       "description": "Who runs PRIZMA: Igor Zelikovsky, Digitalkin AI, Bielefeld, Germany. English summary of the German legal notice."
     },
     "privacy": {
-      "title": "How PRIZMA handles website data",
+      "title": "Privacy Policy | PRIZMA",
       "description": "Cookieless page stats from Vercel Web Analytics, an anonymous click counter, and where contact-form messages go. Written for business customers."
     },
     "terms": {
-      "title": "Terms for using the PRIZMA system",
+      "title": "Terms of Use | PRIZMA",
       "description": "Rules for companies that use PRIZMA to produce and publish content. English summary; the German terms control if the texts differ."
     },
     "data-deletion": {
-      "title": "Delete Facebook or Instagram data held by PRIZMA",
+      "title": "Data Deletion | PRIZMA",
       "description": "How to ask for deletion of comments, messages and tokens stored when a business connects Facebook or Instagram to Prizma."
     }
   },

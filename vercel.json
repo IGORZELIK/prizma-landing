@@ -4,6 +4,16 @@
       "source": "/",
       "destination": "/de",
       "statusCode": 301
+    },
+    {
+      "source": "/de/datenschutz",
+      "destination": "/de/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/datenschutz/",
+      "destination": "/de/privacy",
+      "statusCode": 301
     }
   ],
   "headers": [

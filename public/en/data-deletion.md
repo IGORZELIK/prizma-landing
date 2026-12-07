@@ -1,5 +1,5 @@
 ---
-title: "Delete Facebook or Instagram data held by PRIZMA"
+title: "Data Deletion | PRIZMA"
 description: "How to ask for deletion of comments, messages and tokens stored when a business connects Facebook or Instagram to Prizma."
 image: "https://prizma.to/og-image.png"
 ---

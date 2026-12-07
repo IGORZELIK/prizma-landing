@@ -298,12 +298,15 @@ function jsonLdBlock(t) {
         '@type': 'Organization',
         '@id': 'https://prizma.to/#organization',
         name: 'PRIZMA',
+        alternateName: 'PRIZMA Content',
         url: 'https://prizma.to',
         logo: 'https://prizma.to/favicon.png',
         email: 'contact@digitalkin.co',
         telephone: '+49-521-96377655',
         address: {
           '@type': 'PostalAddress',
+          streetAddress: 'Bleicherfeldstraße 31',
+          postalCode: '33689',
           addressLocality: 'Bielefeld',
           addressCountry: 'DE',
         },
@@ -440,7 +443,7 @@ function assertSources() {
 function assertMarkdown(pages) {
   const de = pages['/de'].body;
   for (const phrase of [
-    'Was ist PRIZMA?',
+    'Was ist PRIZMA und wie funktioniert Social-Media-Automatisierung mit KI?',
     'ab 900 € einmalig',
     'ab 490 € pro Monat',
     'Häufige Fragen',
@@ -449,11 +452,25 @@ function assertMarkdown(pages) {
     'Bielefeld, Deutschland',
     '+49 521 96377655',
     'Content-Produktion als Service',
+    'alternateName',
+    'Bleicherfeldstraße 31',
   ]) {
     if (!de.includes(phrase)) throw new Error(`German markdown is missing a page fact: ${phrase}`);
   }
-  if (de.includes('Bleicherfeldstraße')) {
-    throw new Error('German homepage markdown includes the imprint street address, which is not on that page');
+  // Street address may appear only in Organization JSON-LD (synced with Impressum).
+  const streetHits = [...de.matchAll(/Bleicherfeldstraße/g)];
+  if (streetHits.length === 0) {
+    throw new Error('German homepage markdown is missing Bleicherfeldstraße in Organization JSON-LD');
+  }
+  const jsonStart = de.indexOf('```json');
+  const jsonEnd = de.indexOf('```', jsonStart + 7);
+  if (jsonStart < 0 || jsonEnd < 0) {
+    throw new Error('German homepage markdown is missing the JSON-LD fence');
+  }
+  for (const match of streetHits) {
+    if (match.index < jsonStart || match.index > jsonEnd) {
+      throw new Error('German homepage markdown includes the imprint street address outside Organization JSON-LD');
+    }
   }
   if (!pages['/en'].body.includes('from €490 per month') || !pages['/en'].body.includes('from €900 one-off')) {
     throw new Error('English markdown is missing the published prices');

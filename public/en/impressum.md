@@ -1,5 +1,5 @@
 ---
-title: "Company details | PRIZMA"
+title: "Imprint | PRIZMA"
 description: "Who runs PRIZMA: Igor Zelikovsky, Digitalkin AI, Bielefeld, Germany. English summary of the German legal notice."
 image: "https://prizma.to/og-image.png"
 ---

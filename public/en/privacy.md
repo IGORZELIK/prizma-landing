@@ -1,5 +1,5 @@
 ---
-title: "How PRIZMA handles website data"
+title: "Privacy Policy | PRIZMA"
 description: "Cookieless page stats from Vercel Web Analytics, an anonymous click counter, and where contact-form messages go. Written for business customers."
 image: "https://prizma.to/og-image.png"
 ---
