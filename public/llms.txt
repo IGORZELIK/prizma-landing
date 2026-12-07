@@ -4,7 +4,7 @@
 
 PRIZMA is operated for the customer: setup and ongoing production are included. It is not sold as a self-serve software license, and no extra in-house staff is required to run the tools.
 
-Official site: [https://prizma.to/de](https://prizma.to/de) (German), [https://prizma.to/en](https://prizma.to/en) (English).
+Official site: [https://prizma.to/](https://prizma.to/) (German), [https://prizma.to/en](https://prizma.to/en) (English).
 
 ## Facts
 
@@ -43,7 +43,7 @@ Official site: [https://prizma.to/de](https://prizma.to/de) (German), [https://p
 
 ## Pages
 
-- [German landing page](https://prizma.to/de): Main offer, formats, pricing, contact
+- [German landing page](https://prizma.to/): Main offer, formats, pricing, contact
 - [English landing page](https://prizma.to/en): English version of the same offer
 - [Imprint (Impressum)](https://prizma.to/de/impressum)
 - [Privacy](https://prizma.to/de/privacy)
@@ -56,6 +56,6 @@ Official site: [https://prizma.to/de](https://prizma.to/de) (German), [https://p
 
 ## Optional
 
-- [Contact form on the German page](https://prizma.to/de#contact)
-- [Pricing on the German page](https://prizma.to/de#pricing)
-- [FAQ on the German page](https://prizma.to/de#faq)
+- [Contact form on the German page](https://prizma.to/#contact)
+- [Pricing on the German page](https://prizma.to/#pricing)
+- [FAQ on the German page](https://prizma.to/#faq)

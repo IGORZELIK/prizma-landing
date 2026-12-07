@@ -11,17 +11,18 @@ const title = Astro.props.title ?? t.seo.title;
 const description = Astro.props.description ?? t.seo.description;
 
 // Canonical is the page's own URL. Legal pages must not point at the language homepage.
-// "/" is a copy of /de (and 301s there in production), so its canonical is /de.
+// German homepage lives at "/"; "/de" 301s there in production, so both canonicalize to "/".
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
-const canonical = path === '/' ? 'https://prizma.to/de' : `https://prizma.to${path}`;
+const isGermanHome = path === '/' || path === '/de';
+const canonical = isGermanHome ? 'https://prizma.to/' : `https://prizma.to${path}`;
 const ogLocale = lang === 'de' ? 'de_DE' : lang === 'ru' ? 'ru_RU' : 'en_US';
 
 // hreflang follows the concrete page, not always the homepage.
-// /ru is noindex and is not part of the set. x-default is the German canonical URL.
+// /ru is noindex and is not part of the set. German home is "/"; x-default follows German.
 const locale = path.match(/^\/(de|en|ru)(\/.*)?$/);
 const suffix = locale?.[2] ?? '';
-const deHref = `https://prizma.to/de${suffix}`;
-const enHref = `https://prizma.to/en${suffix}`;
+const deHref = suffix ? `https://prizma.to/de${suffix}` : 'https://prizma.to/';
+const enHref = suffix ? `https://prizma.to/en${suffix}` : 'https://prizma.to/en';
 const emitHreflang = lang !== 'ru';
 ---
 

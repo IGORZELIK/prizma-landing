@@ -12,7 +12,7 @@ PRIZMA produziert aus Ihren Produktdaten Beiträge, Reels, Karussells und Storie
 
 [Sofie anrufen](tel:+4952196377655)
 
-[Anfrage schreiben](https://prizma.to/de#contact)
+[Anfrage schreiben](https://prizma.to/#contact)
 
 KI-Assistentin, rund um die Uhr: +49 521 96377655
 
@@ -343,7 +343,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
       "name": "Content-Produktion als Service",
       "serviceType": "Content-Produktion und Veröffentlichung in sozialen Netzwerken",
       "description": "PRIZMA erstellt aus Produktdaten Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos und veröffentlicht sie nach Plan auf den vereinbarten Kanälen. Einrichtung und Betrieb sind enthalten. Der Umfang pro Monat ist fest vereinbart.",
-      "url": "https://prizma.to/de",
+      "url": "https://prizma.to/",
       "provider": {
         "@id": "https://prizma.to/#organization"
       },
@@ -396,8 +396,8 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
     },
     {
       "@type": "FAQPage",
-      "@id": "https://prizma.to/de#faq",
-      "url": "https://prizma.to/de",
+      "@id": "https://prizma.to/#faq",
+      "url": "https://prizma.to/",
       "inLanguage": "de",
       "mainEntity": [
         {
