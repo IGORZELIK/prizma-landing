@@ -20,7 +20,7 @@ Germany
 
 ## Contact
 
-Phone: [+49 521 96377655](tel:+4952196377655) (AI assistant)
+Phone: [+49 521 98995858](tel:+4952198995858) (AI assistant)
 Email: [contact@digitalkin.co](mailto:contact@digitalkin.co)
 
 ## Responsible for content pursuant to § 18 (2) MStV

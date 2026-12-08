@@ -8,11 +8,11 @@ image: "https://prizma.to/og-image.png"
 
 PRIZMA is a system that turns your product data into posts, reels, carousels and articles and publishes them on your channels on schedule. We set it up and run it for you. The monthly volume is agreed up front.
 
-[Call Sofie](tel:+4952196377655)
+[Call Sofie](tel:+4952198995858)
 
 [Write to us](https://prizma.to/en#contact)
 
-AI assistant, around the clock: +49 521 96377655
+AI assistant, around the clock: +49 521 98995858
 
 ## One topic. Six formats. Every channel.
 
@@ -77,7 +77,7 @@ Approval fully automatic, partial or per post, following your rules. Then the po
 
 ## Content for your industry.
 
-E-commerce, manufacturing, travel. This is the content PRIZMA produces. Most of it is built on our clients' real photos and videos. Whether and where AI is added is the client's call. In the examples, the caption says so.
+E-commerce, manufacturers, travel. This is the content PRIZMA produces. Most of it is built on our clients' real photos and videos. Whether and where AI is added is the client's call. In the examples, the caption says so.
 
 ### E-commerce — Online shop (Food & household)
 
@@ -91,7 +91,7 @@ Around 19,000 items from over 70 sellers. PRIZMA picks topics straight from the 
 
 - Recipe pin: leads to the recipe page and on to matching products.
 
-### Manufacturing — Manufacturer (Cast iron pans)
+### Manufacturers — Manufacturer (Cast iron pans)
 
 - Fully AI-generated: steak onto the hot pan, grill marks, closing shot with claim. Sound on: bottom right.
 
@@ -99,13 +99,13 @@ Around 19,000 items from over 70 sellers. PRIZMA picks topics straight from the 
 
 - Fully AI-generated: seasonal autumn post, barbecue night in the kitchen instead of outdoors.
 
-### Travel agency — Travel agency (Content in Ukrainian)
+### Travel agency — Travel agency (Example in German)
 
-- The manager’s avatar is AI-generated, the hotel footage is real.
+- The manager’s avatar is AI-generated, the footage is real. Subtitles in German.
 
-- A tour operator offer becomes an album: price, dates, the manager’s contact, one highlight per slide.
+- A tour operator offer becomes an album: price and dates on the cover, one hotel highlight per slide.
 
-- A hook in the first seconds, then hotels, price and the manager’s contact.
+- A hook in the first seconds, then hotel, price and dates, ending with a call to enquire.
 
 ## Who PRIZMA works for
 
@@ -213,7 +213,7 @@ Tell us about your products and channels. We'll suggest a monthly scope and show
 
 ### Direct contact
 
-- Phone: [+49 521 96377655](tel:+4952196377655)
+- Phone: [+49 521 98995858](tel:+4952198995858)
 - Email: [contact@digitalkin.co](mailto:contact@digitalkin.co)
 - Location: Bielefeld, Germany
 - Languages: German · English · Russian

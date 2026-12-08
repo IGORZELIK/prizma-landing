@@ -36,7 +36,7 @@ Zusätzlich betreiben wir einen anonymen Klickzähler für Terminlinks auf calen
 
 Wenn Sie das Kontaktformular ausfüllen, verarbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, ggf. Unternehmen und Nachricht) zur Bearbeitung Ihrer Anfrage. Zur unmittelbaren Benachrichtigung werden diese Angaben über den Messengerdienst Telegram (Telegram FZ-LLC, Dubai, Vereinigte Arabische Emirate) an uns weitergeleitet. Für die VAE besteht kein Angemessenheitsbeschluss der EU-Kommission; die Übermittlung erfolgt daher auf Grundlage Ihrer Anfrage und zur Durchführung vorvertraglicher Maßnahmen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und lit. f DSGVO. Wenn Sie diese Übermittlung vermeiden möchten, kontaktieren Sie uns bitte direkt per E-Mail.
 
-**Telefon:** Anrufe unter +49 521 96377655 nimmt die KI-Assistentin von Digitalkin AI entgegen und weist zu Beginn darauf hin. Welche Daten dabei verarbeitet werden, steht in der [Datenschutzerklärung von digitalkin.co](https://www.digitalkin.co/datenschutz.html), Abschnitt 6.
+**Telefon:** Anrufe unter +49 521 98995858 nimmt die KI-Assistentin von Digitalkin AI entgegen und weist zu Beginn darauf hin. Welche Daten dabei verarbeitet werden, steht in der [Datenschutzerklärung von digitalkin.co](https://www.digitalkin.co/datenschutz.html), Abschnitt 6.
 
 ## 6. Speicherdauer
 

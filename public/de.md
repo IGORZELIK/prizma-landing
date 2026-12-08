@@ -10,11 +10,11 @@ Eine Idee. Alle Formen.
 
 PRIZMA produziert aus Ihren Produktdaten Beiträge, Reels, Karussells und Stories und veröffentlicht sie nach Plan auf Ihren Kanälen. Einrichtung und Betrieb übernehmen wir. Der Umfang pro Monat ist fest vereinbart.
 
-[Sofie anrufen](tel:+4952196377655)
+[Sofie anrufen](tel:+4952198995858)
 
 [Anfrage schreiben](https://prizma.to/#contact)
 
-KI-Assistentin, rund um die Uhr: +49 521 96377655
+KI-Assistentin, rund um die Uhr: +49 521 98995858
 
 ## Ein Thema. Sechs Formate inklusive Reels. Alle Kanäle.
 
@@ -79,7 +79,7 @@ Freigabe vollautomatisch, teilweise oder je Beitrag, ganz nach Ihren Regeln. Dan
 
 ## Content für Onlineshops und Hersteller
 
-Onlineshop, Produktion, Reisebüro. So sieht der Content aus, den PRIZMA produziert. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde; die KI-Kennzeichnung steht in den Beispielen in der Beschreibung.
+Onlineshop, Hersteller, Reisebüro. So sieht der Content aus, den PRIZMA produziert. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde; die KI-Kennzeichnung steht in den Beispielen in der Beschreibung.
 
 ### Online-Handel — Online-Shop (Lebensmittel & Haushalt)
 
@@ -93,7 +93,7 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Rezept-Pin: führt auf die Rezeptseite, dort zu den passenden Produkten.
 
-### Produktion — Hersteller (Gusseisenpfannen)
+### Hersteller — Hersteller (Gusseisenpfannen)
 
 - Komplett mit KI erzeugt: Steak auf die heiße Pfanne, Grillstreifen, Schlussbild mit Claim. Ton an: unten rechts.
 
@@ -101,13 +101,13 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 - Komplett mit KI erzeugt: Saisonpost für Herbst, Grillabend in der Küche statt draußen.
 
-### Reisebüro — Reisebüro (Inhalte auf Ukrainisch)
+### Reisebüro — Reisebüro (Beispiel auf Deutsch)
 
-- Der Avatar der Managerin ist mit KI erzeugt, die Aufnahmen des Hotels sind echt.
+- Der Avatar der Managerin ist mit KI erzeugt, die Aufnahmen sind echt. Untertitel auf Deutsch.
 
-- Aus einem Angebot des Veranstalters wird ein Album: Preis, Termine, Kontakt der Managerin, je Slide ein Vorteil.
+- Aus einem Angebot des Veranstalters wird ein Album: Preis und Termine auf dem Titel, je Slide ein Vorteil des Hotels.
 
-- Hook in den ersten Sekunden, dann Hotels, Preis und Kontakt der Managerin.
+- Hook in den ersten Sekunden, dann Hotel, Preis und Termin, zum Schluss der Aufruf zur Anfrage.
 
 ## Für Onlineshops, Hersteller und Reiseveranstalter
 
@@ -237,7 +237,7 @@ PRIZMA verarbeitet Inhalte Ihres Unternehmens: Produkte, Angebote, Termine und A
 
 ### Wo sitzt PRIZMA und für welche Region werden die Texte ausgerichtet?
 
-Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 96377655, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar.
+Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar.
 
 ### Was kostet Social-Media-Content für einen Onlineshop im Monat?
 
@@ -261,7 +261,7 @@ Nennen Sie uns Ihre Produkte und Kanäle. Wir schlagen einen Monatsumfang vor un
 
 ### Direkter Kontakt
 
-- Telefon: [+49 521 96377655](tel:+4952196377655)
+- Telefon: [+49 521 98995858](tel:+4952198995858)
 - E-Mail: [contact@digitalkin.co](mailto:contact@digitalkin.co)
 - Standort: Bielefeld, Deutschland
 - Sprachen: Deutsch · Englisch · Russisch
@@ -289,7 +289,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
       "url": "https://prizma.to",
       "logo": "https://prizma.to/favicon.png",
       "email": "contact@digitalkin.co",
-      "telephone": "+49-521-96377655",
+      "telephone": "+49-521-98995858",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Bleicherfeldstraße 31",
@@ -313,7 +313,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
       ],
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+49-521-96377655",
+        "telephone": "+49-521-98995858",
         "email": "contact@digitalkin.co",
         "contactType": "customer service",
         "areaServed": [
@@ -461,7 +461,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Wo sitzt PRIZMA und für welche Region werden die Texte ausgerichtet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 96377655, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar."
+            "text": "Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar."
           }
         },
         {
