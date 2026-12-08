@@ -11,8 +11,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
+// German homepage is served at "/"; /de.md remains the markdown alternate.
 export const HTML_PATHS = [
-  '/de',
   '/en',
   '/de/impressum',
   '/en/impressum',
@@ -298,12 +298,15 @@ function jsonLdBlock(t) {
         '@type': 'Organization',
         '@id': 'https://prizma.to/#organization',
         name: 'PRIZMA',
+        alternateName: 'PRIZMA Content',
         url: 'https://prizma.to',
         logo: 'https://prizma.to/favicon.png',
         email: 'contact@digitalkin.co',
         telephone: '+49-521-98995858',
         address: {
           '@type': 'PostalAddress',
+          streetAddress: 'Bleicherfeldstraße 31',
+          postalCode: '33689',
           addressLocality: 'Bielefeld',
           addressCountry: 'DE',
         },
@@ -324,7 +327,7 @@ function jsonLdBlock(t) {
         serviceType: 'Content-Produktion und Veröffentlichung in sozialen Netzwerken',
         description:
           'PRIZMA erstellt aus Produktdaten Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos und veröffentlicht sie nach Plan auf den vereinbarten Kanälen. Einrichtung und Betrieb sind enthalten. Der Umfang pro Monat ist fest vereinbart.',
-        url: 'https://prizma.to/de',
+        url: 'https://prizma.to/',
         provider: { '@id': 'https://prizma.to/#organization' },
         areaServed: countries,
         availableLanguage: ['de', 'en', 'ru'],
@@ -360,8 +363,8 @@ function jsonLdBlock(t) {
       },
       {
         '@type': 'FAQPage',
-        '@id': 'https://prizma.to/de#faq',
-        url: 'https://prizma.to/de',
+        '@id': 'https://prizma.to/#faq',
+        url: 'https://prizma.to/',
         inLanguage: 'de',
         mainEntity: t.faq.items.map((item) => ({
           '@type': 'Question',
@@ -374,10 +377,13 @@ function jsonLdBlock(t) {
   return ['```json', JSON.stringify(graph, null, 2), '```'].join('\n');
 }
 
-function renderLegal(source, file, t) {
+function renderLegal(source, file, t, urlPath) {
   const legal = extractLegal(source, file);
+  const key = urlPath.slice(urlPath.lastIndexOf('/') + 1);
+  const seo = t.seo_legal && t.seo_legal[key];
+  if (!seo) throw new Error(`Missing seo_legal.${key} for ${urlPath}`);
   const lines = [
-    frontmatter({ title: t.seo.title, description: t.seo.description }),
+    frontmatter({ title: seo.title, description: seo.description }),
     `# ${legal.h1}`,
     '',
   ];
@@ -417,6 +423,9 @@ function assertSources() {
   const vercel = JSON.parse(read('vercel.json'));
   const rewriteSources = new Set((vercel.rewrites || []).map((rule) => rule.source));
   const headerSources = new Set((vercel.headers || []).map((rule) => rule.source));
+  if (!rewriteSources.has('/')) throw new Error('vercel.json rewrite missing for /');
+  if (!headerSources.has('/')) throw new Error('vercel.json Link header missing for /');
+  if (!headerSources.has('/de.md')) throw new Error('vercel.json markdown header missing for /de.md');
   for (const page of HTML_PATHS) {
     for (const source of [page, `${page}/`]) {
       if (!rewriteSources.has(source)) throw new Error(`vercel.json rewrite missing for ${source}`);
@@ -424,9 +433,15 @@ function assertSources() {
     }
     if (!headerSources.has(`${page}.md`)) throw new Error(`vercel.json markdown header missing for ${page}.md`);
   }
-  const redirect = (vercel.redirects || []).find((rule) => rule.source === '/' && rule.destination === '/de' && rule.statusCode === 301);
-  if (!redirect) throw new Error('The / → /de 301 is missing from vercel.json');
+  const redirects = vercel.redirects || [];
+  const redirectDe = redirects.find((rule) => rule.source === '/de' && rule.destination === '/' && rule.statusCode === 301);
+  const redirectDeSlash = redirects.find((rule) => rule.source === '/de/' && rule.destination === '/' && rule.statusCode === 301);
+  if (!redirectDe || !redirectDeSlash) throw new Error('The /de → / 301 is missing from vercel.json');
+  if (redirects.some((rule) => rule.source === '/' && rule.destination === '/de')) {
+    throw new Error('The old / → /de 301 must not remain in vercel.json');
+  }
   const middleware = read('middleware.js');
+  if (!middleware.includes("'/'")) throw new Error('middleware matcher missing /');
   for (const page of HTML_PATHS) {
     if (!middleware.includes(`'${page}'`) || !middleware.includes(`'${page}/'`)) {
       throw new Error(`middleware matcher missing ${page}`);
@@ -437,7 +452,7 @@ function assertSources() {
 function assertMarkdown(pages) {
   const de = pages['/de'].body;
   for (const phrase of [
-    'Was ist PRIZMA?',
+    'Was ist PRIZMA und wie funktioniert Social-Media-Automatisierung mit KI?',
     'ab 900 € einmalig',
     'ab 490 € pro Monat',
     'Häufige Fragen',
@@ -446,17 +461,37 @@ function assertMarkdown(pages) {
     'Bielefeld, Deutschland',
     '+49 521 98995858',
     'Content-Produktion als Service',
+    'alternateName',
+    'Bleicherfeldstraße 31',
   ]) {
     if (!de.includes(phrase)) throw new Error(`German markdown is missing a page fact: ${phrase}`);
   }
-  if (de.includes('Bleicherfeldstraße')) {
-    throw new Error('German homepage markdown includes the imprint street address, which is not on that page');
+  // Street address may appear only in Organization JSON-LD (synced with Impressum).
+  const streetHits = [...de.matchAll(/Bleicherfeldstraße/g)];
+  if (streetHits.length === 0) {
+    throw new Error('German homepage markdown is missing Bleicherfeldstraße in Organization JSON-LD');
+  }
+  const jsonStart = de.indexOf('```json');
+  const jsonEnd = de.indexOf('```', jsonStart + 7);
+  if (jsonStart < 0 || jsonEnd < 0) {
+    throw new Error('German homepage markdown is missing the JSON-LD fence');
+  }
+  for (const match of streetHits) {
+    if (match.index < jsonStart || match.index > jsonEnd) {
+      throw new Error('German homepage markdown includes the imprint street address outside Organization JSON-LD');
+    }
   }
   if (!pages['/en'].body.includes('from €490 per month') || !pages['/en'].body.includes('from €900 one-off')) {
     throw new Error('English markdown is missing the published prices');
   }
   if (pages['/en'].body.includes('## Häufige Fragen') || pages['/en'].body.includes('```json')) {
     throw new Error('English page markdown includes German FAQ or JSON-LD that the English page does not render');
+  }
+  if (!pages['/en'].body.startsWith('---\ntitle: "Done-for-you content from your product catalog | PRIZMA"')) {
+    throw new Error('English homepage markdown is missing its international title');
+  }
+  if (pages['/en'].body.includes('Content production as a service for online retailers')) {
+    throw new Error('English homepage markdown is still using the literal translation as its title');
   }
   const impressum = pages['/de/impressum'].body;
   for (const phrase of ['Igor Zelikovsky', 'Bleicherfeldstraße 31', '§ 5 DDG', '33689 Bielefeld']) {
@@ -481,13 +516,13 @@ export function generateAgentMarkdown() {
     '/de': renderHome(de, 'de', {
       title: de.seo_home.title,
       description: de.seo_home.description,
-      canonical: 'https://prizma.to/de',
+      canonical: 'https://prizma.to/',
       showcase,
       roadmapSource,
     }),
     '/en': renderHome(en, 'en', {
-      title: en.seo.title,
-      description: en.seo.description,
+      title: en.seo_home.title,
+      description: en.seo_home.description,
       canonical: 'https://prizma.to/en',
       showcase,
       roadmapSource,
@@ -496,7 +531,7 @@ export function generateAgentMarkdown() {
 
   for (const [urlPath, file] of Object.entries(LEGAL_FILES)) {
     const lang = urlPath.startsWith('/de/') ? de : en;
-    bodies[urlPath] = renderLegal(read(file), file, lang);
+    bodies[urlPath] = renderLegal(read(file), file, lang, urlPath);
   }
 
   const pages = {};
@@ -508,6 +543,8 @@ export function generateAgentMarkdown() {
     };
     write(`public${urlPath}.md`, body);
   }
+  // German HTML is at "/"; markdown alternate stays /de.md. Middleware serves both paths.
+  pages['/'] = pages['/de'];
 
   const module = `// Generated by scripts/build-agent-markdown.mjs. Do not edit by hand.\nexport const pages = ${JSON.stringify(pages, null, 2)};\n`;
   write('lib/agent-pages.js', module);

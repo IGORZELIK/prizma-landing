@@ -1,8 +1,23 @@
 {
   "redirects": [
     {
-      "source": "/",
-      "destination": "/de",
+      "source": "/de",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/datenschutz",
+      "destination": "/de/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/datenschutz/",
+      "destination": "/de/privacy",
       "statusCode": 301
     }
   ],
@@ -55,20 +70,7 @@
       ]
     },
     {
-      "source": "/de",
-      "headers": [
-        {
-          "key": "Link",
-          "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\", </de.md>; rel=\"alternate\"; type=\"text/markdown\""
-        },
-        {
-          "key": "Vary",
-          "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/de/",
+      "source": "/",
       "headers": [
         {
           "key": "Link",
@@ -93,7 +95,7 @@
         },
         {
           "key": "Link",
-          "value": "</de>; rel=\"canonical\""
+          "value": "</>; rel=\"canonical\""
         }
       ]
     },
@@ -487,18 +489,7 @@
   ],
   "rewrites": [
     {
-      "source": "/de",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": ".*text/markdown.*"
-        }
-      ],
-      "destination": "/de.md"
-    },
-    {
-      "source": "/de/",
+      "source": "/",
       "has": [
         {
           "type": "header",

@@ -1,7 +1,7 @@
 // Vercel Routing Middleware. Astro static files are served before vercel.json
-// rewrites, so a header `has` rewrite cannot replace /de/index.html. This
-// runs first: Accept: text/markdown gets the built markdown, every other
-// request continues to the static HTML. The / → /de 301 is not matched here.
+// rewrites, so a header `has` rewrite cannot replace index.html. This runs
+// first: Accept: text/markdown gets the built markdown, every other request
+// continues to the static HTML. The /de → / 301 is not matched here.
 
 import { next } from '@vercel/functions';
 import { pages } from './lib/agent-pages.js';
@@ -46,8 +46,7 @@ export default function middleware(request) {
 export const config = {
   runtime: 'nodejs',
   matcher: [
-    '/de',
-    '/de/',
+    '/',
     '/en',
     '/en/',
     '/de/impressum',

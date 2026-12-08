@@ -20,12 +20,15 @@ const graph = {
       '@type': 'Organization',
       '@id': 'https://prizma.to/#organization',
       name: 'PRIZMA',
+      alternateName: 'PRIZMA Content',
       url: 'https://prizma.to',
       logo: 'https://prizma.to/favicon.png',
       email: 'contact@digitalkin.co',
       telephone: '+49-521-98995858',
       address: {
         '@type': 'PostalAddress',
+        streetAddress: 'Bleicherfeldstraße 31',
+        postalCode: '33689',
         addressLocality: 'Bielefeld',
         addressCountry: 'DE',
       },
@@ -46,7 +49,7 @@ const graph = {
       serviceType: 'Content-Produktion und Veröffentlichung in sozialen Netzwerken',
       description:
         'PRIZMA erstellt aus Produktdaten Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos und veröffentlicht sie nach Plan auf den vereinbarten Kanälen. Einrichtung und Betrieb sind enthalten. Der Umfang pro Monat ist fest vereinbart.',
-      url: 'https://prizma.to/de',
+      url: 'https://prizma.to/',
       provider: { '@id': 'https://prizma.to/#organization' },
       areaServed: countries,
       availableLanguage: ['de', 'en', 'ru'],
@@ -82,8 +85,8 @@ const graph = {
     },
     {
       '@type': 'FAQPage',
-      '@id': 'https://prizma.to/de#faq',
-      url: 'https://prizma.to/de',
+      '@id': 'https://prizma.to/#faq',
+      url: 'https://prizma.to/',
       inLanguage: 'de',
       mainEntity: items.map((item) => ({
         '@type': 'Question',
