@@ -1,6 +1,4 @@
 ---
-import PrismLogo from './PrismLogo.astro';
-
 interface Props {
   t: Record<string, any>;
 }
@@ -9,8 +7,6 @@ const headline = t.hero.h1 as string | undefined;
 ---
 
 <section class="hero" id="hero">
-  <PrismLogo />
-
   <h1 class="hero-slogan">{headline || t.hero.slogan}</h1>
   {headline && <p class="hero-subline">{t.hero.slogan}</p>}
   <p class="hero-subtitle">{t.hero.subtitle}</p>
