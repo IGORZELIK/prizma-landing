@@ -4,11 +4,11 @@ description: "Beiträge, Reels, Karussells und Stories aus Produktdaten für Onl
 image: "https://prizma.to/og-image.png"
 ---
 
-# Social-Media-Content aus Produktdaten: automatisiert produziert und veröffentlicht
+# Social-Media-Content aus Produktdaten
 
 Eine Idee. Alle Formen.
 
-PRIZMA produziert aus Ihren Produktdaten Beiträge, Reels, Karussells und Stories und veröffentlicht sie nach Plan auf Ihren Kanälen. Einrichtung und Betrieb übernehmen wir. Der Umfang pro Monat ist fest vereinbart.
+Beiträge, Reels, Karussells und Stories entstehen aus Ihrem Katalog und gehen nach Plan auf Ihre Kanäle. Einrichtung und Betrieb übernehmen wir. Der Umfang pro Monat ist fest vereinbart.
 
 [Sofie anrufen](tel:+4952198995858)
 
@@ -18,7 +18,7 @@ KI-Assistentin, rund um die Uhr: +49 521 98995858
 
 ## Ein Thema. Sechs Formate inklusive Reels. Alle Kanäle.
 
-## Was PRIZMA aus Produktdaten produziert
+## Sechs Formate aus einem Thema
 
 Regelmäßig posten reicht heute nicht mehr. Algorithmen bewerten Konsistenz, thematische Relevanz und Nutzerverhalten. PRIZMA erzeugt die gewünschten Formate aus einem einzigen Thema, jedes passgenau für seinen Kanal.
 
@@ -209,7 +209,7 @@ Sie legen fest, welche Inhalte automatisch veröffentlicht und welche vorab gepr
 
 ### Was ist PRIZMA und wie funktioniert Social-Media-Automatisierung mit KI?
 
-PRIZMA ist ein System, das aus Ihren Produktdaten Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos produziert und nach Plan auf Ihren Kanälen veröffentlicht. Wir richten es für Sie ein und betreiben es. Der Umfang pro Monat ist fest vereinbart. So können Sie Social-Media-Content erstellen lassen, ohne eine eigene Redaktion aufzubauen.
+PRIZMA ist ein System für laufende Social-Media-Automatisierung mit KI: Aus dem Katalog entstehen Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos, die nach Plan auf Ihren Kanälen erscheinen. Wir richten es für Sie ein und betreiben es. Der Umfang pro Monat ist fest vereinbart. So können Sie Social-Media-Content erstellen lassen, ohne eine eigene Redaktion aufzubauen.
 
 ### Was kostet PRIZMA im Monat?
 
@@ -405,7 +405,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Was ist PRIZMA und wie funktioniert Social-Media-Automatisierung mit KI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PRIZMA ist ein System, das aus Ihren Produktdaten Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos produziert und nach Plan auf Ihren Kanälen veröffentlicht. Wir richten es für Sie ein und betreiben es. Der Umfang pro Monat ist fest vereinbart. So können Sie Social-Media-Content erstellen lassen, ohne eine eigene Redaktion aufzubauen."
+            "text": "PRIZMA ist ein System für laufende Social-Media-Automatisierung mit KI: Aus dem Katalog entstehen Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos, die nach Plan auf Ihren Kanälen erscheinen. Wir richten es für Sie ein und betreiben es. Der Umfang pro Monat ist fest vereinbart. So können Sie Social-Media-Content erstellen lassen, ohne eine eigene Redaktion aufzubauen."
           }
         },
         {
