@@ -1,6 +1,6 @@
 ---
 title: "Automatisierter Social-Media-Content aus Produktdaten | PRIZMA"
-description: "Beiträge, Reels, Karussells und Stories aus Produktdaten für Onlineshops, Hersteller und Reiseveranstalter, automatisiert produziert. Ab 490 €/Monat zzgl. USt."
+description: "Social-Media-Content aus Produktdaten: Posts, Reels, Karussells und Stories automatisch produziert. Für Onlineshops und Hersteller, ab 490 €/Monat."
 image: "https://prizma.to/og-image.png"
 ---
 
@@ -20,7 +20,7 @@ KI-Assistentin, rund um die Uhr: +49 521 98995858
 
 ## Sechs Formate aus einem Thema
 
-Regelmäßig posten reicht heute nicht mehr. Algorithmen bewerten Konsistenz, thematische Relevanz und Nutzerverhalten. PRIZMA erzeugt die gewünschten Formate aus einem einzigen Thema, jedes passgenau für seinen Kanal.
+Regelmäßig posten reicht heute nicht mehr. Algorithmen bewerten Konsistenz, thematische Relevanz und Nutzerverhalten. PRIZMA erzeugt Instagram-Posts, Reels, Karussells und Stories automatisch aus einem einzigen Thema, jedes passgenau für seinen Kanal.
 
 ### Post
 
@@ -28,7 +28,7 @@ Ein Beitrag mit einer klaren Aussage zu Ihrem Produkt oder Angebot. Bild und Tex
 
 ### Reel
 
-Kurzvideo mit klarer Botschaft. Reels zeigen die Plattformen auch Menschen, die Ihnen noch nicht folgen. So erreichen Sie neue Leute ohne Anzeigenbudget.
+Kurzvideo mit klarer Botschaft, automatisch aus Ihren Produktdaten. Reels zeigen die Plattformen auch Menschen, die Ihnen noch nicht folgen. So erreichen Sie neue Leute ohne Anzeigenbudget.
 
 ### Karussell
 
@@ -77,7 +77,7 @@ PRIZMA recherchiert das Thema, richtet den Text auf echte Suchanfragen und Ihre 
 
 Freigabe vollautomatisch, teilweise oder je Beitrag, ganz nach Ihren Regeln. Danach geht der Beitrag auf den vereinbarten Kanälen live.
 
-## Content für Onlineshops und Hersteller
+## Social-Media-Content für Onlineshops und Hersteller
 
 Onlineshop, Hersteller, Reisebüro. So sieht der Content aus, den PRIZMA produziert. Grundlage sind meist echte Fotos und Videos der Kunden. Ob und wo KI dazukommt, entscheidet der Kunde; die KI-Kennzeichnung steht in den Beispielen in der Beschreibung.
 
@@ -111,13 +111,13 @@ Rund 19.000 Artikel von über 70 Anbietern. PRIZMA wählt die Themen direkt aus 
 
 ## Für Onlineshops, Hersteller und Reiseveranstalter
 
-### Onlineshops
+### Onlineshops und Händler
 
-Ihr Sortiment ist laufend auf Ihren Kanälen zu sehen: Produkte, Preise und Aktionen, die auch in der Suche gefunden werden.
+Ihr Sortiment ist laufend auf Instagram, Facebook und Pinterest zu sehen: Produkte, Preise und Aktionen, automatisch aus Ihrem Katalog und auch in der Suche auffindbar.
 
 ### Hersteller und Marken
 
-Aus Produktdaten und Fachwissen entstehen Inhalte, die Kunden finden und verstehen.
+Aus Produktdaten und Fachwissen entstehen Beiträge und Reels, die Händler und Endkunden finden und verstehen.
 
 ### Reiseveranstalter
 
@@ -221,7 +221,7 @@ Erstellung und Veröffentlichung sind enthalten, freigegeben nach Ihren Regeln. 
 
 ### Welche Formate produziert PRIZMA, inklusive Reels?
 
-PRIZMA produziert sechs Formate aus einem Thema: Post, Reel, Karussell, Story, Blog-Artikel und KI-Avatar.
+PRIZMA produziert sechs Formate aus einem Thema: Instagram-Post, Reel, Karussell, Story, Blog-Artikel und KI-Avatar-Video. Reels und Karussells entstehen automatisch aus Ihren Produktdaten, jedes Format passend für den jeweiligen Kanal.
 
 ### Wird der Content automatisch veröffentlicht?
 
@@ -229,7 +229,7 @@ Die Freigabe kann vollautomatisch, teilweise oder je Beitrag erfolgen, ganz nach
 
 ### Für wen ist PRIZMA geeignet: Onlineshops und Hersteller?
 
-PRIZMA arbeitet für Onlineshops, Hersteller und Marken, Reisebüros sowie Agenturen und Reseller.
+PRIZMA arbeitet für Onlineshops und Händler, Hersteller und Marken, Reisebüros sowie Agenturen und Reseller. Alle bekommen Social-Media-Content, der automatisch aus Produktdaten entsteht und nach Plan veröffentlicht wird.
 
 ### Wie geht PRIZMA mit Datenschutz und KI-Kennzeichnung um?
 
@@ -237,11 +237,11 @@ PRIZMA verarbeitet Inhalte Ihres Unternehmens: Produkte, Angebote, Termine und A
 
 ### Wo sitzt PRIZMA und für welche Region werden die Texte ausgerichtet?
 
-Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar.
+Der Standort ist Bielefeld, Deutschland. PRIZMA arbeitet für Unternehmen in ganz Deutschland, Österreich und der Schweiz. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar.
 
 ### Was kostet Social-Media-Content für einen Onlineshop im Monat?
 
-Der Betrieb kostet ab 490 € pro Monat. Der Preis hängt von Menge, Formaten, Kanälen und Sprachen ab. Die Einrichtung kostet ab 900 € einmalig. Alle Preise verstehen sich zzgl. gesetzlicher Umsatzsteuer.
+Social-Media-Content für einen Onlineshop kostet bei PRIZMA im Betrieb ab 490 € pro Monat. Der Preis hängt von Menge, Formaten, Kanälen und Sprachen ab. Die Einrichtung kostet ab 900 € einmalig. Alle Preise verstehen sich zzgl. gesetzlicher Umsatzsteuer.
 
 ### Wie unterscheidet sich PRIZMA von einer Agentur oder einem Tool?
 
@@ -250,6 +250,46 @@ KI-Tools für Content gibt es viele, bedienen muss sie trotzdem jemand. Mit PRIZ
 ### Welche Produktdaten braucht PRIZMA?
 
 Als Quelle reichen Katalog, Produktfeed, Website oder Ihr Telegram-Kanal. Auf Wunsch holen wir neue Themen automatisch ab. Themen entstehen aus Ihrem Sortiment; vor der Veröffentlichung wird geprüft, ob die Produkte noch erhältlich sind.
+
+### Wie lässt sich Social-Media-Content mit KI automatisieren?
+
+Social-Media-Content lässt sich automatisieren, indem Produktdaten die Themen liefern und ein System daraus Posts, Reels und Karussells erzeugt und nach Plan veröffentlicht. Bei PRIZMA richten wir das für Sie ein und betreiben es. Sie legen Umfang und Kanäle fest und entscheiden, was vor der Veröffentlichung geprüft wird.
+
+### Können Instagram-Posts automatisch aus Produktdaten entstehen?
+
+Ja. PRIZMA liest Katalog, Produktfeed oder Website und erzeugt daraus Instagram-Posts, Karussells und Stories mit passendem Bild und Text. Die Veröffentlichung erfolgt automatisch zu den vereinbarten Zeiten. Auf Wunsch geht jeder Beitrag erst nach Ihrer Freigabe live. Vor der Veröffentlichung wird zudem die Verfügbarkeit der Produkte geprüft.
+
+### Wie entstehen Reels aus Produktdaten?
+
+Reels entstehen bei PRIZMA aus einem Thema Ihres Katalogs: Das System wählt das Produkt, schreibt die Botschaft und produziert das Kurzvideo mit Ihren Fotos und Videos oder mit KI-Material. Ob und wo KI zum Einsatz kommt, entscheiden Sie. In der Beschreibung der Beispiele steht die KI-Kennzeichnung.
+
+### Wie bekomme ich einen automatischen Content-Plan für Social Media?
+
+Einen automatischen Content-Plan erhalten Sie, indem Sie den monatlichen Umfang und die Kanäle festlegen. PRIZMA verteilt die Themen aus Ihrem Sortiment auf Formate und Termine und veröffentlicht nach Plan. Ein Thema entfaltet sich automatisch in alle Formate, sodass Ihre Aussage auf allen Kanälen einheitlich bleibt.
+
+### Ist PRIZMA eine Alternative zur Social-Media-Agentur?
+
+Ja. Für die laufende Produktion und Veröffentlichung von Social-Media-Content aus Produktdaten ersetzt PRIZMA eine Social-Media-Agentur. Auf Kommentare bei Instagram und Facebook antwortet PRIZMA automatisch, stellt Kunden Rückfragen und übernimmt die Angaben aus den Kommentaren. Strategie und bezahlte Anzeigen übernimmt PRIZMA nicht, dafür brauchen Sie weiterhin eine Agentur oder Ihr eigenes Team. Einrichtung und Betrieb übernehmen wir, der Monatsumfang ist fest vereinbart. Für Agenturen gibt es eigene Reseller-Konditionen.
+
+### Eignet sich PRIZMA für Hersteller und B2B-Unternehmen?
+
+Ja. Hersteller und Marken nutzen PRIZMA, um aus Produktdaten und Fachwissen regelmäßig Beiträge, Reels und Karussells zu veröffentlichen. Ein KI-Redakteur prüft jeden Text anhand der Wissensbasis Ihres Unternehmens, Tonalität und Branche werden bei der Einrichtung erfasst. Händler und Endkunden finden so laufend neue, fachlich passende Inhalte.
+
+### Auf welchen Kanälen kann PRIZMA automatisch posten?
+
+PRIZMA veröffentlicht automatisch auf Instagram, Facebook, Threads, TikTok, YouTube, Pinterest und Telegram. Jeder Inhalt wird passend für den jeweiligen Kanal aufbereitet. Die direkte Anbindung weiterer Plattformen, darunter LinkedIn, ist in Arbeit. Die Freigabe legen Sie fest: vollautomatisch, teilweise oder je Beitrag.
+
+### Was brauche ich, um mit Social-Media-Automatisierung zu starten?
+
+Sie brauchen eine Datenquelle, zum Beispiel Katalog, Produktfeed oder Website, und eine Vorstellung vom Monatsumfang. Alles Weitere übernehmen wir: Analyse der Tonalität, Anbindung der Kanäle und erste Inhalte zur Abstimmung. Die Einrichtung kostet ab 900 € einmalig, der Betrieb ab 490 € pro Monat, jeweils zzgl. Umsatzsteuer.
+
+### Wie schnell können wir mit PRIZMA starten?
+
+In der Regel kann es nach etwa einer Woche losgehen, im Durchschnitt nach zwei Wochen, abhängig von der Komplexität des Projekts. Zur Einrichtung gehören die Analyse der Tonalität, die Anbindung der Kanäle und erste Inhalte zur Abstimmung. Die Einrichtung kostet ab 900 € einmalig, jeweils zzgl. Umsatzsteuer.
+
+### Gibt es bei PRIZMA eine Mindestvertragslaufzeit?
+
+Ja, die Mindestvertragslaufzeit beträgt derzeit einen Monat. Der Betrieb kostet ab 490 € pro Monat, die Einrichtung ab 900 € einmalig, jeweils zzgl. Umsatzsteuer. Welcher Umfang und welche Kanäle für Sie sinnvoll sind, legen wir gemeinsam fest.
 
 ## Sofie (KI-Assistentin)
 
@@ -429,7 +469,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Welche Formate produziert PRIZMA, inklusive Reels?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PRIZMA produziert sechs Formate aus einem Thema: Post, Reel, Karussell, Story, Blog-Artikel und KI-Avatar."
+            "text": "PRIZMA produziert sechs Formate aus einem Thema: Instagram-Post, Reel, Karussell, Story, Blog-Artikel und KI-Avatar-Video. Reels und Karussells entstehen automatisch aus Ihren Produktdaten, jedes Format passend für den jeweiligen Kanal."
           }
         },
         {
@@ -445,7 +485,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Für wen ist PRIZMA geeignet: Onlineshops und Hersteller?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PRIZMA arbeitet für Onlineshops, Hersteller und Marken, Reisebüros sowie Agenturen und Reseller."
+            "text": "PRIZMA arbeitet für Onlineshops und Händler, Hersteller und Marken, Reisebüros sowie Agenturen und Reseller. Alle bekommen Social-Media-Content, der automatisch aus Produktdaten entsteht und nach Plan veröffentlicht wird."
           }
         },
         {
@@ -461,7 +501,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Wo sitzt PRIZMA und für welche Region werden die Texte ausgerichtet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Der Standort ist Bielefeld, Deutschland. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar."
+            "text": "Der Standort ist Bielefeld, Deutschland. PRIZMA arbeitet für Unternehmen in ganz Deutschland, Österreich und der Schweiz. Die Sprachen sind Deutsch, Englisch und Russisch. PRIZMA richtet den Text auf echte Suchanfragen und Ihre Region aus. Kontakt: Telefon +49 521 98995858, E-Mail contact@digitalkin.co. Die KI-Assistentin Sofie ist rund um die Uhr unter derselben Nummer erreichbar."
           }
         },
         {
@@ -469,7 +509,7 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "name": "Was kostet Social-Media-Content für einen Onlineshop im Monat?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Der Betrieb kostet ab 490 € pro Monat. Der Preis hängt von Menge, Formaten, Kanälen und Sprachen ab. Die Einrichtung kostet ab 900 € einmalig. Alle Preise verstehen sich zzgl. gesetzlicher Umsatzsteuer."
+            "text": "Social-Media-Content für einen Onlineshop kostet bei PRIZMA im Betrieb ab 490 € pro Monat. Der Preis hängt von Menge, Formaten, Kanälen und Sprachen ab. Die Einrichtung kostet ab 900 € einmalig. Alle Preise verstehen sich zzgl. gesetzlicher Umsatzsteuer."
           }
         },
         {
@@ -486,6 +526,86 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Als Quelle reichen Katalog, Produktfeed, Website oder Ihr Telegram-Kanal. Auf Wunsch holen wir neue Themen automatisch ab. Themen entstehen aus Ihrem Sortiment; vor der Veröffentlichung wird geprüft, ob die Produkte noch erhältlich sind."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lässt sich Social-Media-Content mit KI automatisieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Social-Media-Content lässt sich automatisieren, indem Produktdaten die Themen liefern und ein System daraus Posts, Reels und Karussells erzeugt und nach Plan veröffentlicht. Bei PRIZMA richten wir das für Sie ein und betreiben es. Sie legen Umfang und Kanäle fest und entscheiden, was vor der Veröffentlichung geprüft wird."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Können Instagram-Posts automatisch aus Produktdaten entstehen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. PRIZMA liest Katalog, Produktfeed oder Website und erzeugt daraus Instagram-Posts, Karussells und Stories mit passendem Bild und Text. Die Veröffentlichung erfolgt automatisch zu den vereinbarten Zeiten. Auf Wunsch geht jeder Beitrag erst nach Ihrer Freigabe live. Vor der Veröffentlichung wird zudem die Verfügbarkeit der Produkte geprüft."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie entstehen Reels aus Produktdaten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reels entstehen bei PRIZMA aus einem Thema Ihres Katalogs: Das System wählt das Produkt, schreibt die Botschaft und produziert das Kurzvideo mit Ihren Fotos und Videos oder mit KI-Material. Ob und wo KI zum Einsatz kommt, entscheiden Sie. In der Beschreibung der Beispiele steht die KI-Kennzeichnung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie bekomme ich einen automatischen Content-Plan für Social Media?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Einen automatischen Content-Plan erhalten Sie, indem Sie den monatlichen Umfang und die Kanäle festlegen. PRIZMA verteilt die Themen aus Ihrem Sortiment auf Formate und Termine und veröffentlicht nach Plan. Ein Thema entfaltet sich automatisch in alle Formate, sodass Ihre Aussage auf allen Kanälen einheitlich bleibt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist PRIZMA eine Alternative zur Social-Media-Agentur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Für die laufende Produktion und Veröffentlichung von Social-Media-Content aus Produktdaten ersetzt PRIZMA eine Social-Media-Agentur. Auf Kommentare bei Instagram und Facebook antwortet PRIZMA automatisch, stellt Kunden Rückfragen und übernimmt die Angaben aus den Kommentaren. Strategie und bezahlte Anzeigen übernimmt PRIZMA nicht, dafür brauchen Sie weiterhin eine Agentur oder Ihr eigenes Team. Einrichtung und Betrieb übernehmen wir, der Monatsumfang ist fest vereinbart. Für Agenturen gibt es eigene Reseller-Konditionen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Eignet sich PRIZMA für Hersteller und B2B-Unternehmen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Hersteller und Marken nutzen PRIZMA, um aus Produktdaten und Fachwissen regelmäßig Beiträge, Reels und Karussells zu veröffentlichen. Ein KI-Redakteur prüft jeden Text anhand der Wissensbasis Ihres Unternehmens, Tonalität und Branche werden bei der Einrichtung erfasst. Händler und Endkunden finden so laufend neue, fachlich passende Inhalte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Auf welchen Kanälen kann PRIZMA automatisch posten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PRIZMA veröffentlicht automatisch auf Instagram, Facebook, Threads, TikTok, YouTube, Pinterest und Telegram. Jeder Inhalt wird passend für den jeweiligen Kanal aufbereitet. Die direkte Anbindung weiterer Plattformen, darunter LinkedIn, ist in Arbeit. Die Freigabe legen Sie fest: vollautomatisch, teilweise oder je Beitrag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was brauche ich, um mit Social-Media-Automatisierung zu starten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie brauchen eine Datenquelle, zum Beispiel Katalog, Produktfeed oder Website, und eine Vorstellung vom Monatsumfang. Alles Weitere übernehmen wir: Analyse der Tonalität, Anbindung der Kanäle und erste Inhalte zur Abstimmung. Die Einrichtung kostet ab 900 € einmalig, der Betrieb ab 490 € pro Monat, jeweils zzgl. Umsatzsteuer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie schnell können wir mit PRIZMA starten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Regel kann es nach etwa einer Woche losgehen, im Durchschnitt nach zwei Wochen, abhängig von der Komplexität des Projekts. Zur Einrichtung gehören die Analyse der Tonalität, die Anbindung der Kanäle und erste Inhalte zur Abstimmung. Die Einrichtung kostet ab 900 € einmalig, jeweils zzgl. Umsatzsteuer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es bei PRIZMA eine Mindestvertragslaufzeit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, die Mindestvertragslaufzeit beträgt derzeit einen Monat. Der Betrieb kostet ab 490 € pro Monat, die Einrichtung ab 900 € einmalig, jeweils zzgl. Umsatzsteuer. Welcher Umfang und welche Kanäle für Sie sinnvoll sind, legen wir gemeinsam fest."
           }
         }
       ]
