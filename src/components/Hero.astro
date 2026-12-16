@@ -21,13 +21,23 @@ function splitHeadline(text: string): [string, string] | null {
 }
 
 const lines = splitHeadline(headline);
+/** German H1 only: mobile break inside line 1 → Social-Media- / Content */
+const mobileBreakLine1 = lines?.[0] === 'Social-Media-Content';
 ---
 
 <section class="hero" id="hero">
   <h1 class="hero-slogan">
     {lines ? (
       <>
-        <span class="hero-slogan-line hero-slogan-line1">{lines[0]}</span>
+        <span class="hero-slogan-line hero-slogan-line1">
+          {mobileBreakLine1 ? (
+            <>
+              <span class="hero-slogan-l1a">Social-Media-</span><br class="hero-slogan-mobile-br" /><span class="hero-slogan-l1b">Content</span>
+            </>
+          ) : (
+            lines[0]
+          )}
+        </span>
         {' '}
         <span class="hero-slogan-line hero-slogan-line2">{lines[1]}</span>
       </>
@@ -84,10 +94,42 @@ const lines = splitHeadline(headline);
     -webkit-text-fill-color: #fff;
   }
 
+  .hero-slogan-l1a,
+  .hero-slogan-l1b {
+    color: inherit;
+    -webkit-text-fill-color: inherit;
+  }
+
+  /* Hidden on desktop/tablet; shown only in the mobile query below. */
+  .hero-slogan-mobile-br {
+    display: none;
+  }
+
   .hero-slogan-line2 {
     /* Whole second line is the accent (no mid-word gradient break). */
     color: rgba(139, 92, 246, 0.95);
     -webkit-text-fill-color: rgba(139, 92, 246, 0.95);
+  }
+
+  @media (max-width: 480px) {
+    .hero-slogan {
+      /* ~30px at 390px; scales so widest line still fits at 360 with ≥20px side inset */
+      font-size: 7.7vw;
+      line-height: 1.12;
+    }
+
+    .hero-slogan-mobile-br {
+      display: block;
+    }
+
+    .hero-slogan-line1 {
+      white-space: normal;
+    }
+
+    .hero-slogan-l1a,
+    .hero-slogan-l1b {
+      white-space: nowrap;
+    }
   }
 
   .hero-subline {
