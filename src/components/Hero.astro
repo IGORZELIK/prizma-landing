@@ -3,12 +3,39 @@ interface Props {
   t: Record<string, any>;
 }
 const { t } = Astro.props;
-const headline = t.hero.h1 as string | undefined;
+const headline = (t.hero.h1 as string | undefined) || (t.hero.slogan as string);
+const hasSeparateSubline = Boolean(t.hero.h1);
+
+/** Split by meaning into two lines; wording unchanged. */
+function splitHeadline(text: string): [string, string] | null {
+  if (text === 'Social-Media-Content aus Produktdaten') {
+    return ['Social-Media-Content', 'aus Produktdaten'];
+  }
+  if (text === 'One idea. Every form.') {
+    return ['One idea.', 'Every form.'];
+  }
+  if (text === 'Одна идея. Все формы.') {
+    return ['Одна идея.', 'Все формы.'];
+  }
+  return null;
+}
+
+const lines = splitHeadline(headline);
 ---
 
 <section class="hero" id="hero">
-  <h1 class="hero-slogan">{headline || t.hero.slogan}</h1>
-  {headline && <p class="hero-subline">{t.hero.slogan}</p>}
+  <h1 class="hero-slogan">
+    {lines ? (
+      <>
+        <span class="hero-slogan-line hero-slogan-line1">{lines[0]}</span>
+        {' '}
+        <span class="hero-slogan-line hero-slogan-line2">{lines[1]}</span>
+      </>
+    ) : (
+      headline
+    )}
+  </h1>
+  {hasSeparateSubline && <p class="hero-subline">{t.hero.slogan}</p>}
   <p class="hero-subtitle">{t.hero.subtitle}</p>
 
   <div class="hero-cta">
@@ -36,15 +63,35 @@ const headline = t.hero.h1 as string | undefined;
   }
 
   .hero-slogan {
-    opacity: 1;
-    background: linear-gradient(135deg, #fff 0%, #E5E7EB 50%, rgba(139, 92, 246, 0.9) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    /* Override global h1 size: ~⅓ smaller at desktop (5rem → ~3.35rem). */
+    font-size: clamp(1.375rem, 3.7vw, 3.35rem);
+    line-height: 1.15;
+    hyphens: none;
+    -webkit-hyphens: none;
+    /* Gradient moved onto line spans; keep h1 itself unclipped. */
+    background: none;
+    -webkit-text-fill-color: unset;
+    color: #fff;
+  }
+
+  .hero-slogan-line {
+    display: block;
+  }
+
+  .hero-slogan-line1 {
+    white-space: nowrap;
+    color: #fff;
+    -webkit-text-fill-color: #fff;
+  }
+
+  .hero-slogan-line2 {
+    /* Whole second line is the accent (no mid-word gradient break). */
+    color: rgba(139, 92, 246, 0.95);
+    -webkit-text-fill-color: rgba(139, 92, 246, 0.95);
   }
 
   .hero-subline {
-    font-family: 'Unbounded', sans-serif;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
     font-weight: 700;
     font-size: clamp(1.05rem, 2.1vw, 1.45rem);
     line-height: 1.35;
