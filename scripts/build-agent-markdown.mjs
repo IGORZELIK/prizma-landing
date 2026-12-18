@@ -326,7 +326,7 @@ function jsonLdBlock(t) {
         name: 'Content-Produktion als Service',
         serviceType: 'Content-Produktion und Veröffentlichung in sozialen Netzwerken',
         description:
-          'PRIZMA erstellt aus Produktdaten Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos und veröffentlicht sie nach Plan auf den vereinbarten Kanälen. Einrichtung und Betrieb sind enthalten. Der Umfang pro Monat ist fest vereinbart.',
+          'PRIZMA erstellt aus Produktdaten Social-Media-Content: Beiträge, Reels, Karussells, Stories, Blog-Artikel mit SEO- und GEO-Optimierung und KI-Avatar-Videos, und veröffentlicht alles nach Plan auf den vereinbarten Kanälen. Einrichtung und Betrieb sind enthalten. Der Umfang pro Monat ist fest vereinbart.',
         url: 'https://prizma.to/',
         provider: { '@id': 'https://prizma.to/#organization' },
         areaServed: countries,
@@ -452,7 +452,7 @@ function assertSources() {
 function assertMarkdown(pages) {
   const de = pages['/de'].body;
   for (const phrase of [
-    'Was ist PRIZMA und wie funktioniert Social-Media-Automatisierung mit KI?',
+    'Was ist PRIZMA und wie funktioniert die Content-Erstellung für Social Media mit KI?',
     'ab 900 € einmalig',
     'ab 490 € pro Monat',
     'Häufige Fragen',

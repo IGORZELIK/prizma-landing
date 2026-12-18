@@ -9,8 +9,8 @@
   },
   "hero": {
     "h1": "Social-Media-Content aus Produktdaten",
-    "slogan": "Eine Idee. Alle Formen.",
-    "subtitle": "Beiträge, Reels, Karussells und Stories entstehen aus Ihrem Katalog und gehen nach Plan auf Ihre Kanäle. Einrichtung und Betrieb übernehmen wir. Der Umfang pro Monat ist fest vereinbart.",
+    "slogan": "Eine Idee. Alle Formen. Optimiert für Google und KI-Suche.",
+    "subtitle": "Social-Media-Content für Ihr Unternehmen: Beiträge, Reels, Karussells und Stories entstehen aus Ihrem Katalog, Blog-Artikel mit SEO- und GEO-Optimierung für Google und KI-Suchen. Alles geht nach Plan auf Ihre Kanäle. Einrichtung und Betrieb übernehmen wir.",
     "cta_primary": "Sofie anrufen",
     "cta_secondary": "Anfrage schreiben",
     "phone_hint": "KI-Assistentin, rund um die Uhr: +49 521 98995858"
@@ -26,16 +26,16 @@
       { "name": "Reel", "desc": "Kurzvideo mit klarer Botschaft, automatisch aus Ihren Produktdaten. Reels zeigen die Plattformen auch Menschen, die Ihnen noch nicht folgen. So erreichen Sie neue Leute ohne Anzeigenbudget." },
       { "name": "Karussell", "desc": "Komplexe Inhalte, übersichtlich aufbereitet. Karussells werden gespeichert und geteilt. Inhalte, zu denen man zurückkommt." },
       { "name": "Story", "desc": "Kurz und tagesaktuell. Stories halten Ihre Kanäle zwischen den größeren Beiträgen präsent und werden meist zuerst gesehen." },
-      { "name": "Blog-Artikel", "desc": "Ein Artikel für die Suche. PRIZMA wertet echte Suchanfragen aus und richtet den Text danach aus." },
+      { "name": "Blog-Artikel mit SEO- und GEO-Optimierung", "desc": "Content-Optimierung für Google und KI-Suchen wie ChatGPT: PRIZMA wertet echte Suchanfragen aus und richtet den Artikel mit SEO- und GEO-Optimierung darauf aus, damit Ihr Unternehmen in Suchergebnissen und KI-Antworten vorkommt." },
       { "name": "KI-Avatar", "desc": "Ein Gesicht für Ihre Marke, ohne Kamera und ohne Drehtermin. Der KI-Avatar spricht Ihre Texte im Videoformat, regelmäßig und in gleichbleibender Qualität." }
     ]
   },
   "why": {
-    "heading": "Produktdaten rein: Social-Media-Automatisierung mit KI",
-    "text": "KI-Tools für Content gibt es viele, bedienen muss sie trotzdem jemand. Mit PRIZMA brauchen Sie dafür niemanden im Haus. Dahinter steht keine Redaktion, die Inhalte entstehen automatisiert: Das System wählt die Themen aus Ihrem Katalog, erzeugt die passenden Formate für jeden Kanal und veröffentlicht nach Plan. Die Texte klingen nach Ihrem Unternehmen und sind auf echte Suchanfragen ausgerichtet. Wir richten alles ein und überwachen den Betrieb. Was vorab geprüft wird, entscheiden Sie.",
+    "heading": "Produktdaten rein: Content-Erstellung und Content-Optimierung mit KI",
+    "text": "Viele Unternehmen erstellen ihren Social-Media-Content noch von Hand, auch wenn sie dafür KI-Tools nutzen. KI-Tools für Content gibt es viele, bedienen muss sie trotzdem jemand. Mit PRIZMA brauchen Sie dafür niemanden im Haus. Dahinter steht keine Redaktion, die Inhalte entstehen automatisiert: Das System wählt die Themen aus Ihrem Katalog, erzeugt die passenden Formate für jeden Kanal und veröffentlicht nach Plan. Die Texte klingen nach Ihrem Unternehmen und sind per Content-Optimierung auf echte Suchanfragen ausgerichtet, für Google und für KI-Suchen. Wir richten alles ein und überwachen den Betrieb. Was vorab geprüft wird, entscheiden Sie.",
     "stats": [
       { "value": "6", "label": "Formate aus einem Thema" },
-      { "value": "SEO", "label": "in jedem Inhalt mitgedacht" },
+      { "value": "SEO und GEO", "label": "in jedem Inhalt mitgedacht" },
       { "value": "Sie", "label": "entscheiden, was veröffentlicht wird" }
     ]
   },
@@ -53,7 +53,7 @@
     "steps": [
       { "title": "Umfang", "desc": "Sie legen fest, wie viele Inhalte welcher Art auf welchen Kanälen erscheinen." },
       { "title": "Produktdaten", "desc": "Katalog, Produktfeed, Website oder Ihr Telegram-Kanal. Auf Wunsch holen wir neue Themen automatisch ab." },
-      { "title": "Produktion", "desc": "PRIZMA recherchiert das Thema, richtet den Text auf echte Suchanfragen und Ihre Region aus und erzeugt die vereinbarten Formate." },
+      { "title": "Produktion", "desc": "PRIZMA recherchiert das Thema, optimiert den Text mit SEO und GEO für echte Suchanfragen und Ihre Region und erzeugt die vereinbarten Formate." },
       { "title": "Veröffentlichung", "desc": "Freigabe vollautomatisch, teilweise oder je Beitrag, ganz nach Ihren Regeln. Danach geht der Beitrag auf den vereinbarten Kanälen live." }
     ]
   },
@@ -74,14 +74,14 @@
         "title": "Heute im Service enthalten",
         "status": "done",
         "items": [
-          { "label": "Sechs Formate plus Reposting", "desc": "Posts, Reels, Karussells, Stories, SEO-Artikel und KI-Avatar, dazu kanalübergreifendes Reposting" },
+          { "label": "Sechs Formate plus Reposting", "desc": "Posts, Reels, Karussells, Stories, Blog-Artikel mit SEO- und GEO-Optimierung und KI-Avatar, dazu kanalübergreifendes Reposting" },
           { "label": "Einheitlicher Content-Plan", "desc": "Ein Thema entfaltet sich automatisch in alle Formate" },
           { "label": "Produktkatalog als Quelle", "desc": "Themen entstehen aus Ihrem Sortiment. Vor der Veröffentlichung wird geprüft, ob die Produkte noch erhältlich sind" },
           { "label": "Prüfung durch einen KI-Redakteur", "desc": "Ein Agent prüft jeden Text anhand der Wissensbasis Ihres Unternehmens und gibt ihn frei oder hält ihn an" },
           { "label": "Analyse bei der Einrichtung", "desc": "Zu Beginn werden Tonalität, Branche und Zielgruppe Ihres Unternehmens erfasst" },
           { "label": "Freigabe vor Veröffentlichung", "desc": "Auf Wunsch geht kein Beitrag ohne Ihre Freigabe online" },
           { "label": "Einstellbarer Automatisierungsgrad", "desc": "Vollautomatisch, teilautomatisch oder mit Einzelfreigabe je Beitrag" },
-          { "label": "Suchmaschinenoptimierung", "desc": "Suchbegriffe, Themen und regionale Ausrichtung sind in die Erstellung eingebunden" },
+          { "label": "SEO- und GEO-Optimierung", "desc": "Suchbegriffe, Themen und regionale Ausrichtung sind in die Erstellung eingebunden, für Google und für KI-Suchen wie ChatGPT" },
           { "label": "Textqualität", "desc": "Jeder Text wird nachbearbeitet, damit er der Sprache Ihres Unternehmens entspricht" },
           { "label": "Auto-Posting in soziale Netzwerke", "desc": "Instagram, Facebook, Threads, TikTok, YouTube, Pinterest, Telegram: Veröffentlichung ohne Handarbeit" },
           { "label": "Anfragen aus Direktnachrichten", "desc": "Name und Telefonnummer aus Facebook-Nachrichten werden erkannt und als Anfrage in Ihr CRM übertragen" },
@@ -179,8 +179,8 @@
     "heading": "Häufige Fragen",
     "items": [
       {
-        "q": "Was ist PRIZMA und wie funktioniert Social-Media-Automatisierung mit KI?",
-        "a": "PRIZMA ist ein System für laufende Social-Media-Automatisierung mit KI: Aus dem Katalog entstehen Beiträge, Reels, Karussells, Stories, Blog-Artikel und KI-Avatar-Videos, die nach Plan auf Ihren Kanälen erscheinen. Wir richten es für Sie ein und betreiben es. Der Umfang pro Monat ist fest vereinbart. So können Sie Social-Media-Content erstellen lassen, ohne eine eigene Redaktion aufzubauen."
+        "q": "Was ist PRIZMA und wie funktioniert die Content-Erstellung für Social Media mit KI?",
+        "a": "PRIZMA übernimmt die laufende Content-Erstellung für Social Media: Aus Ihrem Katalog entstehen Beiträge, Reels, Karussells, Stories, Blog-Artikel mit SEO- und GEO-Optimierung und KI-Avatar-Videos, die nach Plan auf Ihren Kanälen erscheinen. Wir richten das System ein und betreiben es. Der Umfang pro Monat ist fest vereinbart. So erhalten Sie regelmäßig Social-Media-Content, ohne eine eigene Redaktion aufzubauen."
       },
       {
         "q": "Was kostet PRIZMA im Monat?",
@@ -236,11 +236,11 @@
       },
       {
         "q": "Wie bekomme ich einen automatischen Content-Plan für Social Media?",
-        "a": "Einen automatischen Content-Plan erhalten Sie, indem Sie den monatlichen Umfang und die Kanäle festlegen. PRIZMA verteilt die Themen aus Ihrem Sortiment auf Formate und Termine und veröffentlicht nach Plan. Ein Thema entfaltet sich automatisch in alle Formate, sodass Ihre Aussage auf allen Kanälen einheitlich bleibt."
+        "a": "Einen automatischen Content-Plan, also einen Redaktionsplan für Social Media, erhalten Sie, indem Sie den monatlichen Umfang und die Kanäle festlegen. PRIZMA verteilt die Themen aus Ihrem Sortiment auf Formate und Termine und veröffentlicht nach Plan. Ein Thema entfaltet sich automatisch in alle Formate, sodass Ihre Aussage auf allen Kanälen einheitlich bleibt."
       },
       {
         "q": "Ist PRIZMA eine Alternative zur Social-Media-Agentur?",
-        "a": "Ja. Für die laufende Produktion und Veröffentlichung von Social-Media-Content aus Produktdaten ersetzt PRIZMA eine Social-Media-Agentur. Auf Kommentare bei Instagram und Facebook antwortet PRIZMA automatisch, stellt Kunden Rückfragen und übernimmt die Angaben aus den Kommentaren. Strategie und bezahlte Anzeigen übernimmt PRIZMA nicht, dafür brauchen Sie weiterhin eine Agentur oder Ihr eigenes Team. Einrichtung und Betrieb übernehmen wir, der Monatsumfang ist fest vereinbart. Für Agenturen gibt es eigene Reseller-Konditionen."
+        "a": "Ja. Für die laufende Produktion und Veröffentlichung von Social-Media-Content aus Produktdaten ersetzt PRIZMA eine Social-Media-Agentur und übernimmt damit einen großen Teil der Social-Media-Betreuung. Auf Kommentare bei Instagram und Facebook antwortet PRIZMA automatisch, stellt Kunden Rückfragen und übernimmt die Angaben aus den Kommentaren. Strategie und bezahlte Anzeigen übernimmt PRIZMA nicht, dafür brauchen Sie weiterhin eine Agentur oder Ihr eigenes Team. Einrichtung und Betrieb übernehmen wir, der Monatsumfang ist fest vereinbart. Für Agenturen gibt es eigene Reseller-Konditionen."
       },
       {
         "q": "Eignet sich PRIZMA für Hersteller und B2B-Unternehmen?",
@@ -261,12 +261,20 @@
       {
         "q": "Gibt es bei PRIZMA eine Mindestvertragslaufzeit?",
         "a": "Ja, die Mindestvertragslaufzeit beträgt derzeit einen Monat. Der Betrieb kostet ab 490 € pro Monat, die Einrichtung ab 900 € einmalig, jeweils zzgl. Umsatzsteuer. Welcher Umfang und welche Kanäle für Sie sinnvoll sind, legen wir gemeinsam fest."
+      },
+      {
+        "q": "Wie optimiert PRIZMA Blog-Artikel für SEO und GEO?",
+        "a": "PRIZMA wertet echte Suchanfragen aus und richtet jeden Blog-Artikel darauf aus: auf die Begriffe, nach denen Ihre Kunden suchen, und auf Ihre Region. Das ist SEO für Google und GEO, also die Optimierung für KI-Suchen wie ChatGPT, damit Ihre Inhalte in Suchergebnissen und KI-Antworten vorkommen. Die Artikel entstehen aus Ihren Produktdaten und werden von einem KI-Redakteur anhand der Wissensbasis Ihres Unternehmens geprüft."
+      },
+      {
+        "q": "Was bedeutet Content-Optimierung bei PRIZMA?",
+        "a": "Content-Optimierung heißt bei PRIZMA, dass jeder Inhalt von Anfang an auf echte Suchanfragen, passende Themen und Ihre Region ausgerichtet wird. Das gilt für Blog-Artikel ebenso wie für Beiträge, Reels und Karussells. So entsteht nicht nur regelmäßig neuer Social-Media-Content, sondern Content, der in der Suche und in KI-Antworten gefunden werden kann."
       }
     ]
   },
   "seo_home": {
-    "title": "Automatisierter Social-Media-Content aus Produktdaten | PRIZMA",
-    "description": "Social-Media-Content aus Produktdaten: Posts, Reels, Karussells und Stories automatisch produziert. Für Onlineshops und Hersteller, ab 490 €/Monat."
+    "title": "Social-Media-Content aus Produktdaten mit SEO und GEO | PRIZMA",
+    "description": "Social-Media-Content, Content-Erstellung und Content-Optimierung aus Produktdaten: Posts, Reels und Blog-Artikel mit SEO- und GEO-Optimierung."
   },
   "seo_legal": {
     "impressum": {
@@ -287,7 +295,7 @@
     }
   },
   "seo": {
-    "title": "Automatisierter Social-Media-Content aus Produktdaten | PRIZMA",
-    "description": "Social-Media-Content aus Produktdaten: Posts, Reels, Karussells und Stories automatisch produziert. Für Onlineshops und Hersteller, ab 490 €/Monat."
+    "title": "Social-Media-Content aus Produktdaten mit SEO und GEO | PRIZMA",
+    "description": "Social-Media-Content, Content-Erstellung und Content-Optimierung aus Produktdaten: Posts, Reels und Blog-Artikel mit SEO- und GEO-Optimierung."
   }
 }
