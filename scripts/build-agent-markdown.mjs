@@ -305,8 +305,6 @@ function jsonLdBlock(t) {
         telephone: '+49-521-98995858',
         address: {
           '@type': 'PostalAddress',
-          streetAddress: 'Bleicherfeldstraße 31',
-          postalCode: '33689',
           addressLocality: 'Bielefeld',
           addressCountry: 'DE',
         },
@@ -413,6 +411,12 @@ function assertSources() {
   if (!faq.includes('Content-Produktion als Service')) {
     throw new Error('FAQ JSON-LD changed. Update the markdown JSON-LD block.');
   }
+  if (faq.includes('streetAddress') || faq.includes('postalCode') || faq.includes('Bleicherfeldstraße') || faq.includes('33689')) {
+    throw new Error('FAQ JSON-LD must not include the imprint street address or postal code');
+  }
+  if (!faq.includes("addressLocality: 'Bielefeld'") || !faq.includes("addressCountry: 'DE'")) {
+    throw new Error('FAQ JSON-LD is missing Bielefeld / DE in PostalAddress');
+  }
   const robots = read('public/robots.txt');
   if (!robots.includes('Content-Signal: search=yes, ai-input=yes, ai-train=yes')) {
     throw new Error('robots.txt is missing the Content-Signal line');
@@ -462,24 +466,19 @@ function assertMarkdown(pages) {
     '+49 521 98995858',
     'Content-Produktion als Service',
     'alternateName',
-    'Bleicherfeldstraße 31',
+    '"addressLocality": "Bielefeld"',
+    '"addressCountry": "DE"',
   ]) {
     if (!de.includes(phrase)) throw new Error(`German markdown is missing a page fact: ${phrase}`);
   }
-  // Street address may appear only in Organization JSON-LD (synced with Impressum).
-  const streetHits = [...de.matchAll(/Bleicherfeldstraße/g)];
-  if (streetHits.length === 0) {
-    throw new Error('German homepage markdown is missing Bleicherfeldstraße in Organization JSON-LD');
+  // Homepage markdown (including Organization JSON-LD) keeps city and country only.
+  if (de.includes('Bleicherfeldstraße') || de.includes('33689') || de.includes('streetAddress') || de.includes('postalCode')) {
+    throw new Error('German homepage markdown must not include the imprint street address or postal code');
   }
   const jsonStart = de.indexOf('```json');
   const jsonEnd = de.indexOf('```', jsonStart + 7);
   if (jsonStart < 0 || jsonEnd < 0) {
     throw new Error('German homepage markdown is missing the JSON-LD fence');
-  }
-  for (const match of streetHits) {
-    if (match.index < jsonStart || match.index > jsonEnd) {
-      throw new Error('German homepage markdown includes the imprint street address outside Organization JSON-LD');
-    }
   }
   if (!pages['/en'].body.includes('from €490 per month') || !pages['/en'].body.includes('from €900 one-off')) {
     throw new Error('English markdown is missing the published prices');

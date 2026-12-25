@@ -340,8 +340,6 @@ Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu
       "telephone": "+49-521-98995858",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bleicherfeldstraße 31",
-        "postalCode": "33689",
         "addressLocality": "Bielefeld",
         "addressCountry": "DE"
       },
